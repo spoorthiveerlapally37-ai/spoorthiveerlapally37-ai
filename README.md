@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋, I'm Spoorthi!
 
-<!--
-**spoorthiveerlapally37-ai/spoorthiveerlapally37-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+💻 Aspiring Software Developer  
+🚀 Interested in Hackathons, Technology & Building Projects
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning programming and software development
+- 💡 Interested in solving real-world problems through technology
+- 👩‍💻 Exploring Python, Java and Web Development
+- 🤝 Excited to collaborate, learn and participate in hackathons
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+- Languages: Python, Java, C
+- Web: HTML, CSS
+- Database: SQL
+- Tools: Git, GitHub
+
+## Goals
+- Build real-world projects
+- Improve problem-solving skills
+- Participate in hackathons
+- Grow as a software developer
+
+## Connect with me
+- LinkedIn: Add your LinkedIn profile link
+
+---
+✨ Learning, building and improving every day!
